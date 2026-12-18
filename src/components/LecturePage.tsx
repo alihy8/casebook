@@ -405,7 +405,7 @@ function NotesPanel({
   onToggleOcr: () => void;
 }) {
   const transcript = slide.transcript?.trim() ?? "";
-  const ocr = slide.ocr?.trim() ?? "";
+  const notes = slide.notes ?? [];
   return (
     <Card className="gap-3 py-4 lg:sticky lg:top-6" data-notes>
       <CardHeader className="gap-1">
@@ -420,32 +420,39 @@ function NotesPanel({
         </h2>
       </CardHeader>
       <CardContent className="flex flex-col gap-4">
-        {transcript ? (
-          <p className="text-sm leading-relaxed whitespace-pre-wrap">{transcript}</p>
+        {notes.length > 0 ? (
+          <ul className="flex list-disc flex-col gap-2 pl-4 text-sm leading-relaxed marker:text-muted-foreground">
+            {notes.map((t, i) => (
+              <li key={i}>{t}</li>
+            ))}
+          </ul>
         ) : (
-          <p className="text-muted-foreground text-sm">No narration on this slide.</p>
+          <p className="text-muted-foreground text-sm">No notes for this slide.</p>
         )}
 
-        <div className="border-t pt-3">
-          <button
-            type="button"
-            onClick={onToggleOcr}
-            aria-expanded={ocrOpen}
-            className="text-muted-foreground hover:text-foreground flex w-full items-center justify-between gap-2 text-xs font-medium uppercase tracking-wider transition-colors"
-          >
-            <span className="flex items-center gap-1.5">
-              <ScanText className="size-3.5" /> Slide text (OCR)
-            </span>
-            <ChevronDown
-              className={cn("size-4 transition-transform", ocrOpen && "rotate-180")}
-            />
-          </button>
-          {ocrOpen && (
-            <p className="text-muted-foreground mt-3 text-xs leading-relaxed whitespace-pre-wrap">
-              {ocr || "No slide text captured."}
-            </p>
-          )}
-        </div>
+        {transcript && (
+          <div className="border-t pt-3">
+            <button
+              type="button"
+              onClick={onToggleOcr}
+              aria-expanded={ocrOpen}
+              className="text-muted-foreground hover:text-foreground flex w-full items-center justify-between gap-2 text-xs font-medium uppercase tracking-wider transition-colors"
+            >
+              <span className="flex items-center gap-1.5">
+                <ScanText className="size-3.5" /> Raw transcript
+              </span>
+              <ChevronDown
+                className={cn("size-4 transition-transform", ocrOpen && "rotate-180")}
+              />
+            </button>
+            {ocrOpen && (
+              <p className="text-muted-foreground mt-3 text-xs leading-relaxed">
+                {transcript}
+                <span className="mt-2 block italic">Auto-generated speech-to-text; may contain errors.</span>
+              </p>
+            )}
+          </div>
+        )}
       </CardContent>
     </Card>
   );
@@ -459,8 +466,8 @@ function Reference({ lecture }: { lecture: Lecture }) {
       <p className="mt-1.5 leading-relaxed">
         {speaker}. <em>{title}</em>
         {course ? ` — ${course}` : ""}. {source.name}.
-        {source.license ? ` Licence: ${source.license}.` : ""} Slides and narration text on this
-        page are extracted from the recording.
+        {source.license ? ` Licence: ${source.license}.` : ""} Slides are frames from the
+        recording; the notes are an edited summary of the narration.
       </p>
       <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
         <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-brand inline-flex items-center gap-1 underline-offset-4 hover:underline">

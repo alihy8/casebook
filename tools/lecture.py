@@ -762,6 +762,19 @@ def main() -> None:
                 "transcript": " ".join(s["transcript_parts"]).strip(),
             }
         )
+    # editorial layer: tools/lectures/<slug>.notes.json = {"<n>": {"title", "notes": [...]}},
+    # written by hand/LLM after the first run; applied only while slide numbering still matches
+    notes_file = Path(__file__).parent / "lectures" / f"{slug}.notes.json"
+    if notes_file.exists():
+        edits = json.loads(notes_file.read_text())
+        if len(edits) == len(slides_json):
+            for sl in slides_json:
+                e = edits.get(str(sl["n"]))
+                if e:
+                    sl["title"] = e.get("title") or sl["title"]
+                    sl["notes"] = e.get("notes", [])
+        else:
+            log(f"{notes_file.name} has {len(edits)} entries but {len(slides_json)} slides: not applied")
     source = {
         "name": args.source_name,
         "url": args.source_url,

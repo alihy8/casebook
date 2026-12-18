@@ -34,7 +34,10 @@ export type LectureSlide = {
   image: string;
   title: string;
   ocr: string;
+  /** raw speech-to-text for this slide */
   transcript: string;
+  /** edited study summary, one short point per entry */
+  notes?: string[];
 };
 
 export type Lecture = {
