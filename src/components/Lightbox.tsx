@@ -2,7 +2,16 @@ import { useEffect } from "react";
 import { X } from "lucide-react";
 import type { Picture } from "@/lib/deck";
 
-export function Lightbox({ picture, onClose }: { picture: Picture | null; onClose: () => void }) {
+export function Lightbox({
+  picture,
+  onClose,
+  srcBase = "media/",
+}: {
+  picture: Picture | null;
+  onClose: () => void;
+  /** folder under public/ that picture.src is relative to */
+  srcBase?: string;
+}) {
   useEffect(() => {
     if (!picture) return;
     const onKey = (e: KeyboardEvent) => {
@@ -34,7 +43,7 @@ export function Lightbox({ picture, onClose }: { picture: Picture | null; onClos
       </button>
       {/* clicking the image closes it too — the whole overlay is the close target */}
       <img
-        src={`${import.meta.env.BASE_URL}media/${picture.src}`}
+        src={`${import.meta.env.BASE_URL}${srcBase}${picture.src}`}
         alt={picture.alt}
         className="max-h-full max-w-full cursor-zoom-out rounded-lg object-contain shadow-2xl"
       />

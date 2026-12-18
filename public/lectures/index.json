@@ -1,0 +1,18 @@
+{
+  "lectures": [
+    {
+      "slug": "skull-base",
+      "title": "Skull base: anatomy and pathology",
+      "speaker": "Jenny Hoang",
+      "course": "Base of Skull: Approach to Pathology",
+      "source": {
+        "name": "Radiopaedia",
+        "url": "https://radiopaedia.org/courses/lecture-collection/pages/588?lang=gb",
+        "license": "CC BY-NC-SA 4.0"
+      },
+      "duration": 2379,
+      "slideCount": 71,
+      "cover": "skull-base/slides/001.webp"
+    }
+  ]
+}

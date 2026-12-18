@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowRight, Check, RotateCcw } from "lucide-react";
+import { ArrowRight, Check, PlayCircle, RotateCcw } from "lucide-react";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Disclosures } from "@/components/Disclosures";
 import { Masthead } from "@/components/Masthead";
@@ -23,6 +23,23 @@ export function IndexPage({ deck }: { deck: Deck }) {
   return (
     <div className="mx-auto w-full max-w-5xl px-6 py-10 md:py-14">
       <Masthead conference={deck.conference} meta={`${total} cases`} />
+
+      <a
+        href="#/lectures"
+        data-lectures-link
+        className="group border-brand/40 bg-brand/[0.06] hover:bg-brand/[0.1] focus-visible:ring-ring/40 mt-6 flex items-center gap-3 rounded-xl border px-4 py-3 transition-colors focus-visible:outline-none focus-visible:ring-[3px]"
+      >
+        <span className="bg-brand/15 text-brand flex size-9 shrink-0 items-center justify-center rounded-full">
+          <PlayCircle className="size-4" />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-sm font-medium">Lectures</span>
+          <span className="text-muted-foreground block text-xs">
+            Recorded talks with slides, narration and notes
+          </span>
+        </span>
+        <ArrowRight className="text-muted-foreground size-4 shrink-0 transition-transform group-hover:translate-x-0.5" />
+      </a>
 
       {/* progress only appears once there is some, and stays a single slim line */}
       {progress.count > 0 && (

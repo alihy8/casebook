@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { CasePage } from "@/components/CasePage";
 import { IndexPage } from "@/components/IndexPage";
+import { LecturePage } from "@/components/LecturePage";
+import { LecturesIndexPage } from "@/components/LecturesIndexPage";
 import { loadDeck, type Deck } from "@/lib/deck";
 
 function useHashRoute() {
@@ -18,13 +20,31 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const route = useHashRoute();
 
+  const isLectureIndex = /^#\/lectures\/?$/.test(route);
+  const lectureMatch = route.match(/^#\/lectures\/([^/]+)(?:\/(\d+))?\/?$/);
+  const onLectures = isLectureIndex || !!lectureMatch;
+
+  // lectures are served from public/lectures/ and never depend on content.json
   useEffect(() => {
+    if (onLectures || deck || error) return;
     loadDeck().then(setDeck).catch((e: Error) => setError(e.message));
-  }, []);
+  }, [onLectures, deck, error]);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
   }, [route]);
+
+  if (isLectureIndex) return <LecturesIndexPage />;
+  if (lectureMatch) {
+    let slug = lectureMatch[1];
+    try {
+      slug = decodeURIComponent(slug);
+    } catch {
+      /* keep the raw segment if it is not valid percent-encoding */
+    }
+    const n = lectureMatch[2] ? Number(lectureMatch[2]) : undefined;
+    return <LecturePage key={slug} slug={slug} initialSlide={n} />;
+  }
 
   if (error) {
     return (

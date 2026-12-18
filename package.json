@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview --port 4173",
     "typecheck": "tsc --noEmit",
-    "extract": "python3 tools/extract.py \"${DECK:-$HOME/Downloads/AliFellow.pptx}\" public"
+    "extract": "python3 tools/extract.py \"${DECK:-$HOME/Downloads/AliFellow.pptx}\" public",
+    "lecture": "uv run --python 3.12 tools/lecture.py"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
