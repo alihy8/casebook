@@ -171,7 +171,9 @@
   border-color: rgb(239 68 68 / 72%);
 }
 @media (prefers-reduced-motion: reduce) {
-  .reveal-shown {
+  .slide-in,
+  .reveal-shown,
+  .overlay-in {
     animation: none;
   }
 }

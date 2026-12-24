@@ -43,4 +43,6 @@ the outputs are `public/lectures/<slug>/slides/*.webp` (WebP at 1280px wide) and
 `public/lectures/<slug>/lecture.json`, both meant to be committed. A top-level
 `public/lectures/index.json` lists the lectures.
 
+The lecture page shows redesigned study slides rendered in HTML/CSS by default (generated from the lecture metadata and notes, plus a final References slide); the original video frames remain available via the **Original frames** toggle. The choice is remembered in `localStorage` (`lecture-view`).
+
 The pipeline also encodes a slide-area-only web video (`public/lectures/<slug>/video.mp4`, 960 px, ~35 MB per 40 min; skip with `--no-video`, tune with `--video-crf`). The lecture page's **Watch this section** plays it from the current slide and follows along.

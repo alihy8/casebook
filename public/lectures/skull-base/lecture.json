@@ -6,7 +6,7 @@
   "source": {
     "name": "Radiopaedia",
     "url": "https://radiopaedia.org/courses/lecture-collection/pages/588?lang=gb",
-    "license": "CC BY-NC-SA 4.0"
+    "license": "© Radiopaedia Events Pty Ltd. Reproduction or public display requires their permission"
   },
   "duration": 2379,
   "slideCount": 71,
@@ -20,7 +20,9 @@
       "title": "Course Introduction",
       "ocr": "R < o -\nSO Radl pdcUld.org\nradiopaedia.org/courses -\ne el Ei. R R R ... N, .Y (pm—\nAny reproduction or public display of all or part of this vi\nexpressly prohibited, unless permission has been expli\n. granted by Radiopedia Events Pty Ltd",
       "transcript": "",
-      "notes": []
+      "notes": [],
+      "kind": "title",
+      "figure": true
     },
     {
       "n": 2,
@@ -33,7 +35,8 @@
       "notes": [
         "Presenter: Dr Jenny K. Hoang, Associate Professor of Radiology, Johns Hopkins Medicine.",
         "Lecture covers skull base anatomy and an approach to skull base pathology."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 3,
@@ -48,7 +51,8 @@
         "Use a problem-based approach to tour the skull base.",
         "Know the top 5 diagnoses.",
         "Cover special sites: clivus, sella, petrous apex and jugular foramen."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 4,
@@ -63,7 +67,9 @@
         "Anterior skull base: from posterior planum sphenoidale and lesser wing of sphenoid anteriorly.",
         "Posterior cranial fossa: everything posterior to dorsum sella, posterior clinoid and petrous ridge.",
         "Middle/central skull base: middle cranial fossa (temporal lobe), sella or cavernous sinus."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/004.webp"
     },
     {
       "n": 5,
@@ -78,7 +84,9 @@
         "Sphenoid bone forms the sella, planum and much of the middle cranial fossa; greater wing forms most of it.",
         "Temporal bone contributes to the middle cranial fossa, petrous ridge and part of the posterior cranial fossa.",
         "Occipital bone contributes to the posterior skull base."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/005.webp"
     },
     {
       "n": 6,
@@ -90,7 +98,9 @@
       "transcript": "Part of level 2 anatomy is taking a look at the bone structure. Part of level 2 anatomy is taking a more detailed look at the bones at the skull base. So, let's start off with the ethmoid region We see in this area the cribriform plate, the favi eethmoidalis and the crista galli.",
       "notes": [
         "Key ethmoid region landmarks: cribriform plate, fovea ethmoidalis and crista galli."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/006.webp"
     },
     {
       "n": 7,
@@ -106,7 +116,8 @@
         "Cribriform plate has holes for olfactory nerves; very thin and easily injured in sinus surgery.",
         "Medial lamella runs from crista galli and nasal septum to vertical lamella of middle turbinate.",
         "Lateral lamella continues from medial lamella to fovea ethmoidalis."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 8,
@@ -119,7 +130,8 @@
       "notes": [
         "Olfactory sulcus contains the olfactory bulb, demonstrated on a CT cisternogram.",
         "Olfactory recess lies below and is the site of esthesioneuroblastoma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 9,
@@ -134,7 +146,9 @@
         "Greater wing of sphenoid is a flat bone forming most of the middle cranial fossa; lesser wing is a sharp ridge.",
         "Greater and lesser wings are separated by the superior orbital fissure (SOF).",
         "Pterygoid process; fracture through both pterygoid plates makes up a Le Fort fracture."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/009.webp"
     },
     {
       "n": 10,
@@ -148,7 +162,9 @@
         "Petrous portion of the temporal bone lies anterior to the internal auditory canal.",
         "Tympanic section contains the inner ear.",
         "Mastoid section lies posteriorly."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/010.webp"
     },
     {
       "n": 11,
@@ -162,7 +178,9 @@
         "Skull base foramina transmit cranial nerves and vessels between brain and neck.",
         "Key holes to know: internal auditory canal, jugular foramen, foramen rotundum, foramen ovale, foramen lacerum, carotid canal.",
         "Diagram also labels foramen cecum, crista galli, orbital plate of frontal bone, lesser sphenoid wing, optic canal, foramen spinosum, foramen magnum."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/011.webp"
     },
     {
       "n": 12,
@@ -177,7 +195,8 @@
         "Transmits the maxillary division (V2) of CN5.",
         "Contains the artery of foramen rotundum and emissary veins from cavernous sinus to pterygoid plexus.",
         "Do not confuse with the vidian canal."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 13,
@@ -192,7 +211,8 @@
         "At a lower level, the horizontal petrous segment of the ICA is seen.",
         "Foramen rotundum is short; posteriorly the petrous apex indents Meckel's cave.",
         "The vidian canal is longer and also runs into the pterygopalatine fossa."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 14,
@@ -206,7 +226,8 @@
         "On coronal images, anatomy resembles an owl: beak and mouth of the owl, with the vidian canal as the eyes.",
         "Vidian canal is much more medial and inferior than foramen rotundum.",
         "Foramen rotundum lies just adjacent to the temporal lobe."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 15,
@@ -221,7 +242,8 @@
         "Transmits the mandibular division (V3) of CN5, supplying lower facial skin and muscles of mastication.",
         "Contains the accessory meningeal branch of the internal maxillary artery.",
         "Foramen spinosum lies nearby and transmits the middle meningeal artery and recurrent branch of V3."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 16,
@@ -234,7 +256,8 @@
       "notes": [
         "Foramen ovale lies just anterior to the horizontal petrous ICA; foramen spinosum lies behind it, laterally.",
         "Mnemonic: a stiletto footprint, with foramen ovale as the forefoot and foramen spinosum as the pointed heel."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 17,
@@ -247,7 +270,8 @@
       "notes": [
         "Coronal section at the level of foramen ovale shows foramen ovale laterally and the ICA medially.",
         "Foramen lacerum also lies nearby on this coronal view."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 18,
@@ -261,7 +285,9 @@
         "Carotid canal transmits the ICA and sympathetic plexus; the ICA transitions from neck to intracranial here.",
         "After entering, the ICA forms the horizontal petrous segment; foramen lacerum lies below before it dives into the cavernous sinus.",
         "Foramen lacerum lies at the medial end of the petrous carotid canal and receives meningeal branches of the ascending pharyngeal artery."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/018.webp"
     },
     {
       "n": 19,
@@ -274,7 +300,8 @@
       "notes": [
         "Foramen lacerum is a jagged foramen seen one slice below the level of foramen ovale.",
         "The horizontal petrous ICA and the carotid canal lie posterior to it; the ICA then ascends into the cavernous sinus."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 20,
@@ -288,7 +315,8 @@
         "The internal auditory canal opens at the porus acusticus.",
         "The IAC transmits CN7, CN8 and the labyrinthine artery.",
         "The stylomastoid foramen transmits CN7."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 21,
@@ -301,7 +329,8 @@
       "notes": [
         "Axial image shows the internal auditory canal.",
         "The stylomastoid foramen contains CN7."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 22,
@@ -314,7 +343,8 @@
       "notes": [
         "On coronal CT the jugular foramen resembles an eagle's head, neck and beak.",
         "The mastoid segment of CN7 descends at this level and exits through the stylomastoid foramen."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 23,
@@ -330,7 +360,8 @@
         "The facial nerve courses through the parotid gland, lateral to the retromandibular vein.",
         "Right-sided soft tissue replaces foramen fat alongside a parotid mass: parotid tumor with perineural spread.",
         "Perineural spread can be detected even on CT."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 24,
@@ -345,7 +376,9 @@
         "Pars nervosa transmits CN9 and the inferior petrosal sinus.",
         "Pars vascularis transmits CN10, CN11 and the sigmoid sinus/internal jugular vein.",
         "Hypoglossal canal lies nearby in the posterior cranial fossa and transmits CN12."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/024.webp"
     },
     {
       "n": 25,
@@ -359,7 +392,8 @@
         "On axial imaging, the jugular foramen has two parts.",
         "Pars nervosa is medial and contains CN9.",
         "Pars vascularis is lateral and contains CN10 and CN11."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 26,
@@ -373,7 +407,8 @@
         "MRI shows the pars nervosa well; it is filled with CSF.",
         "Pars vascularis contains the internal jugular vein.",
         "On CT, the hypoglossal canal lies just lateral to the clivus."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 27,
@@ -388,17 +423,20 @@
         "Jugular foramen lies lateral to the beak.",
         "Stylomastoid foramen is on the same coronal slice, just inferior.",
         "The mastoid segment of CN7 descends toward the stylomastoid foramen."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 28,
       "start": 855.0,
       "end": 862.5,
       "image": "slides/028.webp",
-      "title": "Approach: From Anatomy to Pathology",
+      "title": "Problem-Based Approach",
       "ocr": "APPROACH",
       "transcript": "So now that we've covered that basic anatomy. That puts us in a good position to talk about some pathologies in the skull base.",
-      "notes": []
+      "notes": [],
+      "kind": "section",
+      "figure": true
     },
     {
       "n": 29,
@@ -413,7 +451,8 @@
         "Benign bony lesions: osteoma, chondroma, hemangioma.",
         "From above (dural/neural): meningioma, nerve sheath tumor, hemangiopericytoma.",
         "From below: nasopharyngeal and sinonasal tumors invading up to the skull base."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 30,
@@ -426,7 +465,8 @@
       "notes": [
         "Top five: meningioma, schwannoma, metastasis, nasopharyngeal or sinonasal malignancy, arrested pneumatization and fibrous dysplasia.",
         "The fifth group comprises benign entities that should not necessarily be biopsied."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 31,
@@ -442,7 +482,8 @@
         "The mass enhances homogeneously and is high density on CT.",
         "The planum is puckered and lifted upward: pneumosinus dilatans, visible on lateral scout images.",
         "Diagnosis: planum sphenoidale meningioma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 32,
@@ -458,7 +499,8 @@
         "T2-bright mass with cystic components, homogeneously enhancing and extra-axial.",
         "Smaller mass in the other internal auditory canal; mass also centred in the cavernous sinus, extending into the CPA.",
         "Diagnosis: NF2 with bilateral CN8 schwannomas and a right CN5 schwannoma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 33,
@@ -474,7 +516,8 @@
         "CT: meningioma is high density and causes hyperostosis or pneumosinus dilatans.",
         "Both enhance vividly and often homogeneously, at overlapping sites.",
         "Meningioma sites: sphenoid, planum, sella, petroclival, jugular foramen; schwannomas arise along cranial nerves."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 34,
@@ -489,7 +532,8 @@
         "Meningioma is the only cavernous sinus pathology that tends to narrow the ICA.",
         "Schwannomas and pituitary adenomas do not narrow the internal carotid artery.",
         "Diagnosis: meningioma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 35,
@@ -504,7 +548,8 @@
         "CT shows extensive involvement of the posterior and central skull base on the right, crossing to the midline.",
         "Soft tissue components with bone destruction.",
         "Diagnosis: renal cell carcinoma metastasis."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 36,
@@ -520,7 +565,8 @@
         "CT: well-demarcated soft tissue; MRI: enhancement, T2 isointense to hypointense.",
         "Plasmacytoma has a large soft tissue component, whereas metastases tend to be centred at the bone.",
         "Diagnosis: plasmacytoma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 37,
@@ -534,7 +580,8 @@
         "60-year-old man with fullness in the right ear.",
         "Central skull base and posterior fossa pathology with clivus destruction and sphenoid sinus soft tissue.",
         "Asymmetric nasopharyngeal mass; diagnosis: nasopharyngeal carcinoma (NPC) invading the skull base, T3."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 38,
@@ -550,7 +597,8 @@
         "CT shows corresponding bone destruction and an expanded foramen.",
         "The expanded foramen is the vidian canal, not foramen rotundum.",
         "Normal contralateral foramen rotundum lies medial to temporal lobe and transmits V2."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 39,
@@ -564,7 +612,8 @@
         "Metastases are often multiple; common primaries include breast, lung, kidney, prostate and GI tract.",
         "Myeloma/plasmacytoma presents as lytic soft tissue lesions.",
         "Local invasion occurs from nasopharyngeal or sinonasal masses."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 40,
@@ -579,7 +628,8 @@
         "MRI: T1 and T2 low signal; active phase can be heterogeneous, T2-high and enhancing.",
         "MRI appears complex and heterogeneous, but CT is diagnostic.",
         "Diagnosis: fibrous dysplasia."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 41,
@@ -593,7 +643,8 @@
         "Developmental bone anomaly: bone is replaced by fibrous tissue and immature woven bone.",
         "70–80% monostotic, but skull base involvement is commonly polyostotic.",
         "Expansion can cause foraminal stenosis."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 42,
@@ -608,29 +659,33 @@
         "T1 hyperintense and somewhat T2 hyperintense; saturates out on fat-saturated post-contrast images, with no true enhancement.",
         "Sphenoid sinus attempted pneumatization with bone softening, but the process stopped.",
         "Do not biopsy; characteristic T1 hyperintensity, fat saturation and bubbly CT appearance."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 43,
       "start": 1518.0,
       "end": 1526.5,
       "image": "slides/043.webp",
-      "title": "Special Skull Base Sites: Introduction",
+      "title": "Special Skull Base Sites",
       "ocr": "",
       "transcript": "Now for skull base special sites that I haven't covered in the top five.",
-      "notes": []
+      "notes": [],
+      "kind": "section",
+      "figure": false
     },
     {
       "n": 44,
       "start": 1526.5,
       "end": 1532.5,
       "image": "slides/044.webp",
-      "title": "Special Skull Base Sites",
+      "title": "Special Sites: Overview",
       "ocr": "SPECIAL SKULL BASE SITES\n1. Clivus\n2. Sella\n3. Petrous apex and IAC\n4. Jugular Foramen",
       "transcript": "And I told you that we'd cover the clivus, the cellar, the petrous apex. And I see and juggler frame.",
       "notes": [
         "Four special sites: clivus, sella, petrous apex and IAC, and jugular foramen."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 45,
@@ -644,7 +699,8 @@
         "Metastasis, lymphoma and myeloma are common at the clivus.",
         "The clivus can also be locally invaded, as in nasopharyngeal carcinoma.",
         "Other clival lesions: chordoma and chondrosarcoma."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 46,
@@ -660,7 +716,8 @@
         "Large posterior fossa mass engulfs and destroys the clivus, heterogeneously enhancing with brainstem mass effect.",
         "Both mastoid air cells are completely opacified, likely from mass effect on nasopharynx and Eustachian tubes.",
         "Diagnosis: chordoma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 47,
@@ -676,7 +733,9 @@
         "One-third arise at the skull base, at the spheno-occipital synchondrosis.",
         "Sacrococcygeal tumors are more common in elderly males; vertebral body tumors also occur.",
         "Histologically malignant but locally invasive and tends not to metastasize; treat with surgery and radiotherapy."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/047.webp"
     },
     {
       "n": 48,
@@ -691,7 +750,8 @@
         "Involves only the left aspect of the clivus; very T2 hyperintense and heterogeneously enhancing.",
         "Asymmetric location is characteristic of chondrosarcoma; enhancement resembles a pumice stone.",
         "GRE shows calcifications."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 49,
@@ -706,7 +766,9 @@
         "Two-thirds arise from the petro-occipital suture; one-third arise anteriorly from the basisphenoid.",
         "Characteristically off midline in the posterior skull, unlike chordoma.",
         "Management: surgery and radiotherapy."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/049.webp"
     },
     {
       "n": 50,
@@ -718,7 +780,8 @@
       "transcript": "Here's another example of a chondrosarcoma. And this one is quite large, but it has that typical enhancement, which to me looks like a pumice stone.",
       "notes": [
         "Large mass with typical heterogeneous 'pumice stone' enhancement of chondrosarcoma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 51,
@@ -733,7 +796,9 @@
         "Other lesions: meningioma, schwannoma and craniopharyngioma.",
         "Cystic/vascular lesions: aneurysm, epidermoid/dermoid and Rathke cyst.",
         "Example shown is a typical garden-variety pituitary adenoma."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/051.webp"
     },
     {
       "n": 52,
@@ -748,7 +813,8 @@
         "Contrast: early intense, later hypointense to normal pituitary.",
         "Sellar mass off to the right, hypo-enhancing compared with the pituitary.",
         "Diagnosis: pituitary adenoma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 53,
@@ -763,7 +829,8 @@
         "Accounts for 15% of intracranial tumors; 1 cm cutoff separates microadenoma from macroadenoma.",
         "Secreting or nonsecreting; most common secreting type is prolactinoma.",
         "Management: transsphenoidal surgery."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 54,
@@ -779,7 +846,8 @@
         "Below: sellar expansion, potentially occupying much of the sphenoid sinus.",
         "Lateral: cavernous sinus invasion and cranial nerve involvement.",
         "Cavernous sinus invasion: tumor involves inferior ICA at carotid sulcus and passes lateral to the carotids."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 55,
@@ -794,7 +862,8 @@
         "Despite its massive, aggressive appearance, it is a benign pituitary adenoma.",
         "Unlike chordoma and chondrosarcoma, it is not T2 hyperintense and shows little enhancement.",
         "It can reach a size comparable to skull base chordoma or chondrosarcoma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 56,
@@ -809,7 +878,8 @@
         "T2 hyperintense; cysts are non-enhancing and T1 isointense, with an enhancing solid component.",
         "Cysts can contain T1 hyperintense components.",
         "Solid parts enhance heterogeneously."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 57,
@@ -823,7 +893,9 @@
         "Benign tumor arising from Rathke pouch epithelium.",
         "Bimodal age peak: 10–14 years (adamantinomatous) and middle-aged adults (papillary).",
         "Treatment is surgery."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/057.webp"
     },
     {
       "n": 58,
@@ -836,7 +908,8 @@
       "notes": [
         "Schwannoma, one of the top five skull base lesions, commonly occurs at the IAC.",
         "Site-specific petrous apex pathologies: petrous apex fluid, petrous apicitis, cholesterol granuloma and cholesteatoma."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 59,
@@ -851,7 +924,9 @@
         "It may be pneumatized (about 33%) or contain bone marrow like the clivus.",
         "Normal when there is no enhancement, no bone destruction and no bony expansion.",
         "Fluid in the petrous apex (effusion) is normal; without enhancement it is not infected."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/059.webp"
     },
     {
       "n": 60,
@@ -866,7 +941,8 @@
         "Mass in the petrous apex anterior to the IAC; T1 and T2 hyperintense with a T2 dark rim.",
         "Smooth bone erosion extends into the internal auditory canal; no true enhancement.",
         "Diagnosis: cholesterol granuloma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 61,
@@ -881,7 +957,8 @@
         "Can cause cranial nerve palsies; enlargement may extend posteriorly into the IAC.",
         "At the petrous apex it can affect Meckel's cave and CN6, which crosses the petrous apex.",
         "Small lesions are often observed; surgery is reserved for symptomatic lesions and is difficult."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 62,
@@ -894,7 +971,9 @@
       "notes": [
         "Craniopharyngioma again: adamantinomatous type in young patients (peak 10–14 years); papillary type, more solid, in middle-aged adults.",
         "Treatment is surgery."
-      ]
+      ],
+      "figure": true,
+      "figureImage": "figures/062.webp"
     },
     {
       "n": 63,
@@ -907,7 +986,8 @@
       "notes": [
         "Pathologies at the petrous apex and IAC: petrous apex fluid, petrous apicitis, cholesterol granuloma, schwannoma and cholesteatoma.",
         "Speaker refers to the temporal bone talk for further detail."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 64,
@@ -920,7 +1000,8 @@
       "notes": [
         "Jugular foramen lesions include paraganglioma, schwannoma, meningioma and metastasis.",
         "Three of the top five skull base diagnoses occur here: schwannoma, meningioma and metastasis."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 65,
@@ -935,7 +1016,8 @@
         "Axial images show pars nervosa, pars vascularis and the adjacent carotid canal; on coronal images the 'eagle head' is disrupted by lytic change.",
         "T2 hyperintense; enhances after contrast with flow voids.",
         "Diagnosis: glomus jugulare paraganglioma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 66,
@@ -949,7 +1031,8 @@
         "Benign glomus body tumor at the jugular foramen; also occurs at the carotid bifurcation and carotid space.",
         "CT shows destructive bone change.",
         "MRI shows vivid enhancement and salt-and-pepper sign, with pepper representing flow voids."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 67,
@@ -963,7 +1046,8 @@
         "Expanding mass at the right jugular foramen, scalloping the clivus; left jugular foramen also looks expanded.",
         "Homogeneously enhancing mass with cystic components and T2 bright signal.",
         "Diagnosis: schwannoma, same NF2 patient as the earlier case."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 68,
@@ -977,7 +1061,8 @@
         "Mass involving the jugular foramen with a dural tail and obtuse margins with the skull base.",
         "Right clivus and lateral jugular foramen are sclerotic on CT; the eagle head is not eroded but more sclerotic than the left.",
         "Diagnosis: meningioma."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 69,
@@ -992,7 +1077,8 @@
         "Meningioma causes permeative, sclerotic change.",
         "Schwannoma causes smooth expansion, like being cut out with a cookie cutter.",
         "Don't forget metastasis, which can mimic paraganglioma with lytic destruction at the jugular foramen."
-      ]
+      ],
+      "figure": true
     },
     {
       "n": 70,
@@ -1007,7 +1093,8 @@
         "Top 5 differentials: meningioma, schwannoma, metastasis, invasion from below, and benign arrested pneumatization/fibrous dysplasia.",
         "Site-specific pathology at four skull base sites: clivus, sella, petrous apex and jugular foramen.",
         "CT and MRI are complementary for skull base evaluation."
-      ]
+      ],
+      "figure": false
     },
     {
       "n": 71,
@@ -1017,7 +1104,9 @@
       "title": "End of Lecture",
       "ocr": "LA .\n\"\\:\"3 Radiopaedia.:",
       "transcript": "",
-      "notes": []
+      "notes": [],
+      "kind": "end",
+      "figure": false
     }
   ],
   "video": {

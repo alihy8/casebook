@@ -1,7 +1,9 @@
 {
  "1": {
   "title": "Course Introduction",
-  "notes": []
+  "notes": [],
+  "kind": "title",
+  "figure": false
  },
  "2": {
   "title": "Base of Skull: Approach to Pathology",
@@ -26,6 +28,14 @@
    "Anterior skull base: from posterior planum sphenoidale and lesser wing of sphenoid anteriorly.",
    "Posterior cranial fossa: everything posterior to dorsum sella, posterior clinoid and petrous ridge.",
    "Middle/central skull base: middle cranial fossa (temporal lobe), sella or cavernous sinus."
+  ],
+  "crop": [
+   [
+    0.0042,
+    0.2333,
+    0.3271,
+    0.9944
+   ]
   ]
  },
  "5": {
@@ -35,12 +45,34 @@
    "Sphenoid bone forms the sella, planum and much of the middle cranial fossa; greater wing forms most of it.",
    "Temporal bone contributes to the middle cranial fossa, petrous ridge and part of the posterior cranial fossa.",
    "Occipital bone contributes to the posterior skull base."
+  ],
+  "crop": [
+   [
+    0.0042,
+    0.225,
+    0.6667,
+    0.9944
+   ]
   ]
  },
  "6": {
   "title": "Level 2 Anatomy: Ethmoid Region",
   "notes": [
    "Key ethmoid region landmarks: cribriform plate, fovea ethmoidalis and crista galli."
+  ],
+  "crop": [
+   [
+    0.0042,
+    0.2361,
+    0.3354,
+    0.9944
+   ],
+   [
+    0.4229,
+    0.6139,
+    0.9437,
+    0.9944
+   ]
   ]
  },
  "7": {
@@ -67,6 +99,20 @@
    "Greater wing of sphenoid is a flat bone forming most of the middle cranial fossa; lesser wing is a sharp ridge.",
    "Greater and lesser wings are separated by the superior orbital fissure (SOF).",
    "Pterygoid process; fracture through both pterygoid plates makes up a Le Fort fracture."
+  ],
+  "crop": [
+   [
+    0.0042,
+    0.2361,
+    0.2771,
+    0.9944
+   ],
+   [
+    0.2792,
+    0.675,
+    0.9958,
+    0.9944
+   ]
   ]
  },
  "10": {
@@ -75,6 +121,20 @@
    "Petrous portion of the temporal bone lies anterior to the internal auditory canal.",
    "Tympanic section contains the inner ear.",
    "Mastoid section lies posteriorly."
+  ],
+  "crop": [
+   [
+    0.0042,
+    0.2361,
+    0.3354,
+    0.9944
+   ],
+   [
+    0.4604,
+    0.5694,
+    0.9958,
+    0.9944
+   ]
   ]
  },
  "11": {
@@ -83,6 +143,14 @@
    "Skull base foramina transmit cranial nerves and vessels between brain and neck.",
    "Key holes to know: internal auditory canal, jugular foramen, foramen rotundum, foramen ovale, foramen lacerum, carotid canal.",
    "Diagram also labels foramen cecum, crista galli, orbital plate of frontal bone, lesser sphenoid wing, optic canal, foramen spinosum, foramen magnum."
+  ],
+  "crop": [
+   [
+    0.0208,
+    0.2167,
+    0.9271,
+    0.9944
+   ]
   ]
  },
  "12": {
@@ -140,6 +208,14 @@
    "Carotid canal transmits the ICA and sympathetic plexus; the ICA transitions from neck to intracranial here.",
    "After entering, the ICA forms the horizontal petrous segment; foramen lacerum lies below before it dives into the cavernous sinus.",
    "Foramen lacerum lies at the medial end of the petrous carotid canal and receives meningeal branches of the ascending pharyngeal artery."
+  ],
+  "crop": [
+   [
+    0.4417,
+    0.2361,
+    0.9958,
+    0.6472
+   ]
   ]
  },
  "19": {
@@ -188,6 +264,14 @@
    "Pars nervosa transmits CN9 and the inferior petrosal sinus.",
    "Pars vascularis transmits CN10, CN11 and the sigmoid sinus/internal jugular vein.",
    "Hypoglossal canal lies nearby in the posterior cranial fossa and transmits CN12."
+  ],
+  "crop": [
+   [
+    0.6604,
+    0.5556,
+    0.9958,
+    0.9944
+   ]
   ]
  },
  "25": {
@@ -216,8 +300,10 @@
   ]
  },
  "28": {
-  "title": "Approach: From Anatomy to Pathology",
-  "notes": []
+  "title": "Problem-Based Approach",
+  "notes": [],
+  "kind": "section",
+  "figure": false
  },
  "29": {
   "title": "Skull Base Lesions: Classification",
@@ -346,11 +432,13 @@
   ]
  },
  "43": {
-  "title": "Special Skull Base Sites: Introduction",
-  "notes": []
+  "title": "Special Skull Base Sites",
+  "notes": [],
+  "kind": "section",
+  "figure": false
  },
  "44": {
-  "title": "Special Skull Base Sites",
+  "title": "Special Sites: Overview",
   "notes": [
    "Four special sites: clivus, sella, petrous apex and IAC, and jugular foramen."
   ]
@@ -381,6 +469,20 @@
    "One-third arise at the skull base, at the spheno-occipital synchondrosis.",
    "Sacrococcygeal tumors are more common in elderly males; vertebral body tumors also occur.",
    "Histologically malignant but locally invasive and tends not to metastasize; treat with surgery and radiotherapy."
+  ],
+  "crop": [
+   [
+    0.0063,
+    0.0,
+    0.3042,
+    0.2917
+   ],
+   [
+    0.6625,
+    0.0,
+    0.9958,
+    0.3444
+   ]
   ]
  },
  "48": {
@@ -399,6 +501,20 @@
    "Two-thirds arise from the petro-occipital suture; one-third arise anteriorly from the basisphenoid.",
    "Characteristically off midline in the posterior skull, unlike chordoma.",
    "Management: surgery and radiotherapy."
+  ],
+  "crop": [
+   [
+    0.7312,
+    0.1889,
+    0.9958,
+    0.5889
+   ],
+   [
+    0.6813,
+    0.6111,
+    0.9958,
+    0.9944
+   ]
   ]
  },
  "50": {
@@ -414,6 +530,14 @@
    "Other lesions: meningioma, schwannoma and craniopharyngioma.",
    "Cystic/vascular lesions: aneurysm, epidermoid/dermoid and Rathke cyst.",
    "Example shown is a typical garden-variety pituitary adenoma."
+  ],
+  "crop": [
+   [
+    0.6687,
+    0.3806,
+    0.9854,
+    0.9889
+   ]
   ]
  },
  "52": {
@@ -468,6 +592,14 @@
    "Benign tumor arising from Rathke pouch epithelium.",
    "Bimodal age peak: 10–14 years (adamantinomatous) and middle-aged adults (papillary).",
    "Treatment is surgery."
+  ],
+  "crop": [
+   [
+    0.1292,
+    0.6306,
+    0.8688,
+    0.9944
+   ]
   ]
  },
  "58": {
@@ -484,6 +616,14 @@
    "It may be pneumatized (about 33%) or contain bone marrow like the clivus.",
    "Normal when there is no enhancement, no bone destruction and no bony expansion.",
    "Fluid in the petrous apex (effusion) is normal; without enhancement it is not infected."
+  ],
+  "crop": [
+   [
+    0.0042,
+    0.0056,
+    0.9958,
+    0.6056
+   ]
   ]
  },
  "60": {
@@ -509,6 +649,14 @@
   "notes": [
    "Craniopharyngioma again: adamantinomatous type in young patients (peak 10–14 years); papillary type, more solid, in middle-aged adults.",
    "Treatment is surgery."
+  ],
+  "crop": [
+   [
+    0.1292,
+    0.6306,
+    0.8688,
+    0.9944
+   ]
   ]
  },
  "63": {
@@ -578,6 +726,8 @@
  },
  "71": {
   "title": "End of Lecture",
-  "notes": []
+  "notes": [],
+  "figure": false,
+  "kind": "end"
  }
 }

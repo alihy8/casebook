@@ -28,7 +28,7 @@ from io import BytesIO
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 
 def log(msg: str) -> None:
@@ -579,7 +579,7 @@ def main() -> None:
     ap.add_argument("--course", default="")
     ap.add_argument("--source-name", default="Radiopaedia")
     ap.add_argument("--source-url", default="")
-    ap.add_argument("--license", default="CC BY-NC-SA 4.0")
+    ap.add_argument("--license", default="")
     ap.add_argument("--prompt", default="")
     ap.add_argument("--work", type=Path, default=None)
     ap.add_argument("--out", type=Path, default=Path("public/lectures"))
@@ -773,8 +773,41 @@ def main() -> None:
                 if e:
                     sl["title"] = e.get("title") or sl["title"]
                     sl["notes"] = e.get("notes", [])
+                    for k in ("kind", "figure", "crop"):  # optional editorial overrides
+                        if k in e:
+                            sl[k] = e[k]
         else:
             log(f"{notes_file.name} has {len(edits)} entries but {len(slides_json)} slides: not applied")
+    # does the original slide carry a figure (scan, diagram)? text-only slides are mostly flat
+    # background, figure slides are not: share of pixels far from the dominant tone (>= 0.14)
+    for sl in slides_json:
+        g = Image.open(out_dir / sl["image"]).convert("L").resize((160, 120))
+        a = np.asarray(g.filter(ImageFilter.MedianFilter(5))).astype(float)
+        bg = np.bincount(a.astype(int).ravel(), minlength=256).argmax()
+        sl["figure"] = bool((np.abs(a - bg) > 40).mean() >= 0.14)
+    # "crop": [[x0,y0,x1,y1], ...] (fractions of the frame) keeps just the images of a slide,
+    # placed side by side at a common height on a transparent background
+    for sl in slides_json:
+        boxes = sl.pop("crop", None)
+        if not boxes:
+            continue
+        frame = Image.open(out_dir / sl["image"]).convert("RGBA")
+        fw, fh = frame.size
+        parts = [frame.crop((round(a * fw), round(b * fh), round(c * fw), round(d * fh)))
+                 for a, b, c, d in boxes]
+        height = max(q.height for q in parts)
+        parts = [q.resize((round(q.width * height / q.height), height)) for q in parts]
+        gap = 16
+        sheet = Image.new("RGBA", (sum(q.width for q in parts) + gap * (len(parts) - 1), height))
+        x = 0
+        for q in parts:
+            sheet.paste(q, (x, 0))
+            x += q.width + gap
+        (out_dir / "figures").mkdir(exist_ok=True)
+        rel = f"figures/{sl['n']:03d}.webp"
+        sheet.save(out_dir / rel, "WEBP", quality=args.quality, method=6)
+        sl["figureImage"] = rel
+        sl["figure"] = True
     source = {
         "name": args.source_name,
         "url": args.source_url,

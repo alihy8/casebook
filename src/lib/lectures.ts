@@ -38,6 +38,12 @@ export type LectureSlide = {
   transcript: string;
   /** edited study summary, one short point per entry */
   notes?: string[];
+  /** title opener, section divider, or end-of-lecture slide (absent = content) */
+  kind?: "title" | "section" | "end";
+  /** true when the original frame contains a scan/diagram worth showing as a figure */
+  figure?: boolean;
+  /** just the images cut out of the frame, when the frame also carries text */
+  figureImage?: string;
 };
 
 export type Lecture = {
